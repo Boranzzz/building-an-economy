@@ -127,7 +127,7 @@ button:focus-visible {
 
 #quarto-sidebar .workbook-nav-date,
 .quarto-title .workbook-title-date {
-  margin-inline-start: 0.5rem;
+  margin-inline-start: 0.4rem;
   color: #626D78;
   font-size: 0.72rem;
   font-style: italic;
