@@ -24,7 +24,7 @@ book:
     - href: index.qmd
       text: Home
     - href: chapters/business-cycle-measurement.qmd
-      text: 'RBC <time class="workbook-nav-date" datetime="2026-12-14">14, Dec., 2026</time>'
+      text: '1. Stochastic Growth <time class="workbook-nav-date" datetime="2026-12-14">14, Dec., 2026</time>'
     - reading-room/index.qmd
     - data-library/index.qmd
 
@@ -39,7 +39,7 @@ format:
     theme: default
     css: styles.css
     grid:
-      sidebar-width: 250px
+      sidebar-width: 280px
       body-width: 700px
       margin-width: 200px
       gutter-width: 2rem
