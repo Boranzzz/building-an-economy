@@ -9,7 +9,7 @@ format:
             font-family: "Times New Roman", Times, serif;
           }
 
-          header#title-block-header .quarto-title-meta-heading {
+          header#title-block-header.quarto-title-block.default .quarto-title-meta-heading {
             letter-spacing: normal;
             text-transform: none;
           }
