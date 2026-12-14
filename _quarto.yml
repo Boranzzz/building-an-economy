@@ -37,9 +37,9 @@ execute:
 format:
   html:
     theme: default
-    css: styles.css
+    css: workbook.css
     grid:
-      sidebar-width: 280px
+      sidebar-width: 315px
       body-width: 700px
       margin-width: 200px
       gutter-width: 2rem
