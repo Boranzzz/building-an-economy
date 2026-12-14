@@ -17,5 +17,5 @@ format:
 ---
 
 ::: {.workbook-intro}
-*This is my personal workbook in quantitative macroeconomics, where I use real-world data to build and explore economic models I learn in class and from textbooks.*
+This is my personal workbook in quantitative macroeconomics, where I use real-world data to build and explore economic models I learn in class and from textbooks.
 :::
