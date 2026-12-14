@@ -1,5 +1,21 @@
 ---
 title: "# Building an Economy {.unnumbered}"
+format:
+  html:
+    language:
+      title-block-author-single: User
+    include-in-header:
+      text: |
+        <style>
+          header#title-block-header .quarto-title-meta {
+            font-family: "Times New Roman", Times, serif;
+          }
+
+          header#title-block-header .quarto-title-meta-heading {
+            letter-spacing: normal;
+            text-transform: none;
+          }
+        </style>
 ---
 
 ::: {.workbook-intro}
