@@ -20,6 +20,7 @@ book:
     background: "#F8F9FA"
     pinned: true
     search: false
+    footer: "[Brian Boran Zhang](https://boranzzz.github.io/)"
   chapters:
     - href: index.qmd
       text: Home
