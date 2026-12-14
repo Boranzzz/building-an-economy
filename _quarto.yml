@@ -1,0 +1,48 @@
+project:
+  type: book
+  output-dir: _book
+  execute-dir: project
+  resources:
+    - assets/fonts/
+
+lang: en
+
+book:
+  title: Building an Economy
+  author: Brian Boran Zhang
+  date: "January 2027"
+  site-url: https://boranzzz.github.io/building-an-economy/
+  sidebar:
+    style: docked
+    background: "#F8F9FA"
+    pinned: true
+  chapters:
+    - href: index.qmd
+      text: Home
+    - chapters/business-cycle-measurement.qmd
+    - reading-room/index.qmd
+    - data-library/index.qmd
+
+bibliography: references.bib
+date-format: MMMM YYYY
+
+execute:
+  freeze: true
+
+format:
+  html:
+    theme: default
+    css: styles.css
+    grid:
+      sidebar-width: 250px
+      body-width: 700px
+      margin-width: 200px
+      gutter-width: 2rem
+    toc: true
+    toc-depth: 2
+    number-depth: 1
+    code-fold: true
+    code-copy: true
+    html-math-method: mathjax
+    language:
+      title-block-published: Established

@@ -1,0 +1,13 @@
+# Data Library {.unnumbered}
+
+## U.S. Data Sources
+
+- [Federal Reserve Economic Data (FRED)](https://fred.stlouisfed.org/)
+- [Bureau of Economic Analysis (BEA)](https://www.bea.gov/data)
+- [Bureau of Labor Statistics (BLS)](https://www.bls.gov/data/)
+- [Federal Reserve Board](https://www.federalreserve.gov/data.htm)
+- [U.S. Census Bureau](https://www.census.gov/data.html)
+
+## Series Catalog
+
+No series have been added yet.

@@ -1,0 +1,14 @@
+---
+toc: false
+title: "# Building an Economy {.unnumbered}"
+---
+
+::: {.workbook-intro}
+*This is my personal workbook in quantitative macroeconomics, where I use real-world data to build and explore economic models I learn in class and from textbooks.*
+:::
+
+::: {.workbook-links}
+- [Business Cycle Measurement](chapters/business-cycle-measurement.qmd)
+- [Reading Room](reading-room/index.qmd)
+- [Data Library](data-library/index.qmd)
+:::

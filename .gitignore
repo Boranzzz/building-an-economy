@@ -1,0 +1,22 @@
+# Quarto build and local tooling
+/_book/
+/.quarto/
+/.jupyter_cache/
+**/.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+/.venv/
+/.Rhistory
+.DS_Store
+
+# Credentials and local datasets
+.env
+.env.*
+*.pem
+*.key
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+
+**/*.quarto_ipynb
