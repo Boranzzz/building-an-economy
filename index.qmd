@@ -7,7 +7,7 @@ title: "# Building an Economy {.unnumbered}"
 :::
 
 ::: {.workbook-links}
-- [RBC](chapters/business-cycle-measurement.qmd)
+- [1. Stochastic Growth](chapters/business-cycle-measurement.qmd)
 - [Reading Room](reading-room/index.qmd)
 - [Data Library](data-library/index.qmd)
 :::
