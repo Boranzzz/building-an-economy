@@ -1,6 +1,6 @@
 # Building an Economy
 
-Brian Boran Zhang · Established January 2027
+Brian Boran Zhang · Established December 2026
 
 ## Local preview
 
