@@ -125,6 +125,14 @@ button:focus-visible {
   font-weight: 620;
 }
 
+#quarto-sidebar .workbook-nav-date {
+  margin-inline-start: 0.5rem;
+  color: #626D78;
+  font-size: 0.72rem;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
 #quarto-margin-sidebar {
   padding-top: clamp(2.3rem, 5.2vw, 5.4rem);
 }
