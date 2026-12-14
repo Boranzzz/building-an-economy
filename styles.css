@@ -125,12 +125,19 @@ button:focus-visible {
   font-weight: 620;
 }
 
-#quarto-sidebar .workbook-nav-date {
+#quarto-sidebar .workbook-nav-date,
+.quarto-title .workbook-title-date {
   margin-inline-start: 0.5rem;
   color: #626D78;
   font-size: 0.72rem;
   font-weight: 400;
   white-space: nowrap;
+}
+
+.quarto-title .workbook-title-date {
+  font-family: var(--workbook-sans);
+  font-size: 0.86rem;
+  letter-spacing: normal;
 }
 
 #quarto-margin-sidebar {
