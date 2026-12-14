@@ -125,14 +125,6 @@ button:focus-visible {
   font-weight: 620;
 }
 
-#quarto-sidebar .quarto-sidebar-footer {
-  margin: 0.9rem 0.55rem 0;
-}
-
-body:has(main .workbook-intro) #quarto-sidebar .quarto-sidebar-footer {
-  display: none;
-}
-
 #quarto-margin-sidebar {
   padding-top: clamp(2.3rem, 5.2vw, 5.4rem);
 }
