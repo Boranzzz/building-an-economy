@@ -23,7 +23,8 @@ book:
   chapters:
     - href: index.qmd
       text: Home
-    - chapters/business-cycle-measurement.qmd
+    - href: chapters/business-cycle-measurement.qmd
+      text: 'RBC <time class="workbook-nav-date" datetime="2026-12-14">14, Dec., 2026</time>'
     - reading-room/index.qmd
     - data-library/index.qmd
 
