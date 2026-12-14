@@ -1,24 +1,10 @@
-# Business Cycle Measurement {#sec-business-cycle-measurement}
+# RBC {#sec-business-cycle-measurement}
 
-## Introduction
-
-## Theory
-
-## Empirical Facts
-
-## Data and Measurement
-
-## Model and Equilibrium
+## Model
 
 ## Calibration
 
-## Computation
-
-## Quantitative Experiments
-
-## Discussion and Extensions
-
-## References
+## Simulation
 
 ::: {#refs}
 :::
