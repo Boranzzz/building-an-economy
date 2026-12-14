@@ -1,3 +1,8 @@
+---
+nocite: |
+  @kydland-prescott-1982
+---
+
 # RBC {#sec-business-cycle-measurement}
 
 ## Model
@@ -5,6 +10,8 @@
 ## Calibration
 
 ## Simulation
+
+## References
 
 ::: {#refs}
 :::
