@@ -1,4 +1,4 @@
-# Data Library {.unnumbered}
+# Data {.unnumbered}
 
 ## U.S. Data Sources
 
