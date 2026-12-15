@@ -1,13 +1,16 @@
 ---
-nocite: |
-  @kydland-prescott-1982
-  @mccandless-2008-solow
 format:
   html:
+    appendix-style: none
     include-in-header:
       text: |
         <style>
-          .section-date {  display: block;
+          header#title-block-header .quarto-title h1.title {
+            font-size: clamp(1.9rem, 3.9vw, 2.875rem);
+          }
+
+          .section-date {
+            display: block;
             margin: 0 0 0.65rem;
             color: #626D78;
             font-size: 0.86rem;
