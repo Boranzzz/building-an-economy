@@ -39,6 +39,13 @@ format:
   html:
     theme: default
     css: workbook.css
+    include-in-header:
+      text: |
+        <style>
+          header#title-block-header .quarto-title h1.title {
+            font-size: clamp(1.9rem, 3.9vw, 2.875rem);
+          }
+        </style>
     grid:
       sidebar-width: 315px
       body-width: 700px
