@@ -72,6 +72,10 @@ $$
 \tilde k_{t+1}=B^{t+1}\tilde k_0+C\sum_{j=0}^{t}B^j\epsilon_{t-j}.
 $$
 
+:::: {.callout-note appearance="minimal" collapse="true" icon="false" #numerical-experiment}
+
+### Numerical experiment
+
 Set $\theta=1/3$, $\delta=0.05$, $n=0.01$ and $\tilde k_0=0$.
 
 ::: {.table-responsive .shock-contributions}
@@ -97,6 +101,8 @@ The fraction of a shock's initial impact remaining after $j$ additional periods 
 $$
 h_{1/2}=\frac{\log(0.5)}{\log B}\approx17.15\ \text{periods}.
 $$
+
+::::
 
 **What prevents capital from drifting?**
 
