@@ -41,10 +41,10 @@ format:
 To study how the economy *fluctuates* around its *steady state*, this chapter introduces stochasticity into the standard Solow model (for simplicity):
 
 $$
-(1+n)k_{t+1}=(1-\delta)k_t+\sigma A_tk_t^\theta.
-$$
+(1+n)k_{t+1}=(1-\delta)k_t+\sigma A_tk_t^\theta,
+$
 
-The chapter introduces stochasticity through
+where
 
 $$
 A_t=\bar A e^{\epsilon_t},\qquad
