@@ -29,6 +29,7 @@ book:
     - data-library/index.qmd
 
 bibliography: references.bib
+nocite: "@kydland-prescott-1982, @mccandless-2008-solow"
 date-format: MMMM YYYY
 
 execute:
