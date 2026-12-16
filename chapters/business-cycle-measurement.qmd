@@ -204,12 +204,16 @@ $$
 
 Let’s try four ways of introducing a shock, one at a time.
 
+::: {.shock-entry-table}
+
 | Shock | What changes? | Where does it enter? |
 |:---|:---|:---|
 | TFP | $A_t=\bar A e^{\epsilon_t}$ | Current production |
 | Capital quality | $k_{t+1}=F(k_t)e^{\epsilon_t}$ | All capital carried into $t+1$ (capital quality shocks are common in macro-finance) |
 | Investment efficiency | $\xi_t i_t=e^{\epsilon_t}i_t$ | New capital installed per unit spent |
 | Depreciation | $\delta_t=\delta+u_t$ | How much of the old stock survives |
+
+:::
 
 **First comparison: TFP or capital quality?**
 
@@ -248,15 +252,21 @@ Why $C$ in one and $1$ in the other? At steady state, new investment accounts fo
 
 With mean-zero i.i.d. shocks of variance $s^2$ and $0<B<1$, the stationary moments are
 
+::: {.shock-entry-table}
+
 | Moment | TFP | Capital quality |
 |:---|:---:|:---:|
 | $\operatorname{Var}(\tilde k_t)$ | $\frac{C^2s^2}{1-B^2}$ | $\frac{s^2}{1-B^2}$ |
 | $\operatorname{Var}(\tilde y_t)$ | $\theta^2 V_k+s^2$ | $\theta^2 V_k$ |
 | $\operatorname{Corr}(\tilde k_t,\tilde k_{t-1})$ | $B$ | $B$ |
 
+:::
+
 *Here $V_k$ is the capital variance in the corresponding column.*
 
 **What about the other two?**
+
+::: {.shock-entry-table}
 
 | Shock | $\tilde k_{t+1}$ | $\tilde y_t$ |
 |:---|:---|:---|
@@ -264,6 +274,8 @@ With mean-zero i.i.d. shocks of variance $s^2$ and $0<B<1$, the stationary momen
 | Capital quality | $B\tilde k_t+\epsilon_t$ | $\theta\tilde k_t$ |
 | Investment efficiency | $B\tilde k_t+C\epsilon_t$ | $\theta\tilde k_t$ |
 | Depreciation | $B\tilde k_t-u_t/(1+n)$ | $\theta\tilde k_t$ |
+
+:::
 
 I kept the parameters from Section 1.1, $\theta=1/3$, $\delta=0.05$ and $n=0.01$. Starting at $\tilde k_0=0$, I drew three shock histories and used each one in all four economies.
 
@@ -274,6 +286,7 @@ I kept the parameters from Section 1.1, $\theta=1/3$, $\delta=0.05$ and $n=0.01$
 With a TFP shock, the stationary standard deviation of log output is about 4.7 times that of log capital in this calibration. Move the very same shock to investment efficiency and the capital path stays exactly the same. Output is now only a third as volatile as capital.
 
 In fact, the two capital paths coincide even before log-linearization. Multiplying output by $e^{\epsilon_t}$ and saving a fixed fraction gives exactly as much new capital as multiplying the efficiency of investment by $e^{\epsilon_t}$.
+
 
 ## Reference
 
