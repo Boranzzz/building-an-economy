@@ -288,6 +288,16 @@ With a TFP shock, the stationary standard deviation of log output is about 4.7 t
 In fact, the two capital paths coincide even before log-linearization. Multiplying output by $e^{\epsilon_t}$ and saving a fixed fraction gives exactly as much new capital as multiplying the efficiency of investment by $e^{\epsilon_t}$.
 
 
+**Does output fluctuate more than capital in the U.S.?**
+
+My first answer was yes. Then I remembered that $k$ and $y$ in the plots above are both measured per worker.
+
+![](../figures/US_Capital_Output.png){fig-alt="U.S. capital stock and real GDP, 1950–2023, in the aggregate and per worker. The ratio of output volatility to capital volatility falls from 5.06 to 0.82."}
+
+In the aggregate, output is about five times as volatile as capital. Per worker, the ratio falls to 0.82! If I end the sample in 2019 and re-estimate both trends, I get 0.98.
+
+What changed? In my Solow exercise, employment grows at a fixed rate. In the data, it fluctuates too. So this is a pretty rough comparison.
+
 ## Reference
 
 ::: {#refs}
