@@ -27,7 +27,7 @@ book:
     - part: '1. Stochastic Growth <time class="workbook-nav-date" datetime="2026-12-14">14 Dec 2026</time>'
       chapters:
         - href: chapters/business-cycle-measurement.qmd
-          text: '1.1 How Do Shocks Accumulate?'
+          text: '1.1 How Do Shocks Accumulate? <time class="workbook-nav-date" datetime="2026-12-15">15 Dec 2026</time>'
         - href: chapters/shock-entry.qmd
           text: '1.2 Does It Matter Where Shocks Enter? <time class="workbook-nav-date" datetime="2026-12-16">16 Dec 2026</time>'
     - reading-room/index.qmd
