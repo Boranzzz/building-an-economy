@@ -251,5 +251,5 @@ div.sourceCode {
 
 /* Hide the repeated breadcrumb trail while retaining the chapter title. */
 body:has(#where-shocks-enter) .quarto-page-breadcrumbs {
-  display: none;
+  display: none !important;
 }
