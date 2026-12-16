@@ -225,3 +225,8 @@ div.sourceCode {
     margin-top: 2rem;
   }
 }
+
+/* Show section 1.1 date only when its sidebar entry is selected. */
+#quarto-sidebar a.sidebar-link[href$="business-cycle-measurement.html"]:not(.active) .workbook-nav-date {
+  display: none;
+}
