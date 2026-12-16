@@ -249,8 +249,7 @@ div.sourceCode {
   }
 }
 
-/* The chapter opens directly with section 1.1; keep the mobile menu toggle. */
-body:has(#where-shocks-enter) #title-block-header,
+/* Hide the repeated breadcrumb trail while retaining the chapter title. */
 body:has(#where-shocks-enter) .quarto-page-breadcrumbs {
   display: none;
 }
