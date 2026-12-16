@@ -228,6 +228,7 @@ div.sourceCode {
 
 /* Show subsection dates only when their sidebar entry is selected. */
 #quarto-sidebar a.sidebar-link[href$="business-cycle-measurement.html"]:not(.active) .workbook-nav-date,
+#quarto-sidebar a.sidebar-link[href$="#model"]:not(.active) .workbook-nav-date,
 #quarto-sidebar a.sidebar-link[href$="shock-entry.html"]:not(.active) .workbook-nav-date {
   display: none;
 }
@@ -246,4 +247,10 @@ div.sourceCode {
   #where-shocks-enter .shock-entry-table table {
     min-width: 38rem;
   }
+}
+
+/* The chapter opens directly with section 1.1; keep the mobile menu toggle. */
+body:has(#where-shocks-enter) #title-block-header,
+body:has(#where-shocks-enter) .quarto-page-breadcrumbs {
+  display: none;
 }

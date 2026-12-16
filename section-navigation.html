@@ -5,18 +5,29 @@ document.addEventListener('DOMContentLoaded', function () {
   var second = links.find(function (a) { return /shock-entry\.html$/.test(a.getAttribute('href')); });
   if (!first || !second) return;
   second.href = first.href + '#where-shocks-enter';
+  if (!/business-cycle-measurement\.html$/.test(location.pathname)) return;
+  first.href = first.href + '#model';
+  var section = document.getElementById('where-shocks-enter');
+  if (!section) return;
   function selectSection() {
-    if (!/business-cycle-measurement\.html$/.test(location.pathname)) return;
-    var isSecond = location.hash === '#where-shocks-enter';
-    first.classList.toggle('active', !isSecond);
-    second.classList.toggle('active', isSecond);
-    document.querySelectorAll('.quarto-page-breadcrumbs .breadcrumb-item:last-child a').forEach(function (a) {
-      var selected = isSecond ? second : first;
-      a.innerHTML = selected.innerHTML;
-      a.href = selected.href;
+    var isSecond = section.getBoundingClientRect().top <= Math.min(180, innerHeight * 0.25);
+    [first, second].forEach(function (a, i) {
+      var selected = i === (isSecond ? 1 : 0);
+      a.classList.toggle('active', selected);
+      if (selected) a.setAttribute('aria-current', 'location');
+      else a.removeAttribute('aria-current');
     });
   }
+  var scheduled = false;
+  function scheduleSelection() {
+    if (scheduled) return;
+    scheduled = true;
+    requestAnimationFrame(function () { scheduled = false; selectSection(); });
+  }
   selectSection();
-  window.addEventListener('hashchange', selectSection);
+  window.addEventListener('scroll', scheduleSelection, { passive: true });
+  window.addEventListener('resize', scheduleSelection);
+  window.addEventListener('hashchange', scheduleSelection);
+  window.addEventListener('load', scheduleSelection);
 });
 </script>
