@@ -1,9 +1,53 @@
 # Reading Room {.unnumbered}
 
-## Classic Papers
+<style>
+.rr-topic {font-family:"Times New Roman",Times,serif; color:#252525; line-height:1.48; font-size:1.07rem}
+main.content .rr-topic h2 {font-size:1.46em; font-weight:normal; margin:1.3em 0 .1em; border:none; padding:0; letter-spacing:-.018em}
+.rr-topic .rr-meta {display:block; font-style:italic; color:#717171; font-size:.86em; margin:0 0 1.38em}
+.rr-topic a {color:#254c68; text-decoration:none}
+.rr-topic a:hover,.rr-topic a:focus-visible {text-decoration:underline; text-underline-offset:.16em}
+.rr-topic .rr-question {display:block; font-weight:bold; margin:1.3em 0 .32em; line-height:1.32}
+.rr-topic .rr-paper {display:block; margin:.3em 0; padding-left:1.15em; text-indent:-1.15em; line-height:1.38}
+.rr-topic .rr-paper a {color:#254c68}
+.rr-topic .rr-meta a {color:inherit; text-decoration:underline; text-underline-offset:.18em; text-decoration-color:#b8bec1}
+.rr-topic p {margin:0}
+@media(max-width:600px){.rr-topic{font-size:1rem}.rr-topic .rr-paper{margin:.62em 0}main.content .rr-topic h2{font-size:1.35em}}
+</style>
 
-## Frontier Papers
+::: {.rr-topic}
 
-## Discussion Notes
+## Where Do Shocks Enter? {#reading-shocks}
 
-## Reading Lists
+[16 Dec 2026 · [Section 1.2](../chapters/business-cycle-measurement.qmd#where-shocks-enter)]{.rr-meta}
+
+<!-- Insert the one- or two-paragraph review here after reading. -->
+
+[How volatile are capital and output?]{.rr-question}
+
+[McCandless (Harvard University Press, 2008). [The ABCs of RBCs](https://doi.org/10.2307/j.ctv1msswkk).]{.rr-paper}
+
+[King and Rebelo (Handbook of Macroeconomics, 1999). [Resuscitating Real Business Cycles](https://doi.org/10.1016/S1574-0048(99)10022-3).]{.rr-paper}
+
+[What does a dollar of investment buy?]{.rr-question}
+
+[Greenwood, Hercowitz and Krusell ([AER]{title="American Economic Review"}, 1997). [Long-Run Implications of Investment-Specific Technological Change](https://www.jeremygreenwood.net/papers/ghk97.pdf).]{.rr-paper}
+
+[Greenwood, Hercowitz and Krusell ([EER]{title="European Economic Review"}, 2000). [The Role of Investment-Specific Technological Change in the Business Cycle](https://doi.org/10.1016/S0014-2921(98)00058-0).]{.rr-paper}
+
+[Fisher ([JPE]{title="Journal of Political Economy"}, 2006). [The Dynamic Effects of Neutral and Investment-Specific Technology Shocks](https://doi.org/10.1086/505048).]{.rr-paper}
+
+[Justiniano, Primiceri and Tambalotti ([RED]{title="Review of Economic Dynamics"}, 2011). [Investment Shocks and the Relative Price of Investment](https://doi.org/10.1016/j.red.2010.08.004).]{.rr-paper}
+
+[How does employment respond to shocks?]{.rr-question}
+
+[Galí ([AER]{title="American Economic Review"}, 1999). [Technology, Employment, and the Business Cycle: Do Technology Shocks Explain Aggregate Fluctuations?](https://doi.org/10.1257/aer.89.1.249)]{.rr-paper}
+
+[Shapiro and Watson (NBER Macroeconomics Annual, 1988). [Sources of Business Cycle Fluctuations](https://doi.org/10.1086/654078).]{.rr-paper}
+
+[How do banks amplify shocks?]{.rr-question}
+
+[Gertler and Kiyotaki (Handbook of Monetary Economics, 2011). [Financial Intermediation and Credit Policy in Business Cycle Analysis](https://doi.org/10.1016/S0169-7218(11)03011-5).]{.rr-paper}
+
+[Gertler, Kiyotaki and Queralto ([JME]{title="Journal of Monetary Economics"}, 2012). [Financial Crises, Bank Risk Exposure and Government Financial Policy](https://doi.org/10.1016/j.jmoneco.2012.11.007).]{.rr-paper}
+
+:::
