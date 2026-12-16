@@ -231,3 +231,14 @@ div.sourceCode {
 #quarto-sidebar a.sidebar-link[href$="shock-entry.html"]:not(.active) .workbook-nav-date {
   display: none;
 }
+
+#quarto-sidebar a.sidebar-link[href$="#where-shocks-enter"]:not(.active) .workbook-nav-date {
+  display: none;
+}
+
+#where-shocks-enter .table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}

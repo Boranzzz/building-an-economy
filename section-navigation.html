@@ -1,0 +1,22 @@
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var links = Array.from(document.querySelectorAll('#quarto-sidebar a.sidebar-link[href]'));
+  var first = links.find(function (a) { return /business-cycle-measurement\.html$/.test(a.getAttribute('href')); });
+  var second = links.find(function (a) { return /shock-entry\.html$/.test(a.getAttribute('href')); });
+  if (!first || !second) return;
+  second.href = first.href + '#where-shocks-enter';
+  function selectSection() {
+    if (!/business-cycle-measurement\.html$/.test(location.pathname)) return;
+    var isSecond = location.hash === '#where-shocks-enter';
+    first.classList.toggle('active', !isSecond);
+    second.classList.toggle('active', isSecond);
+    document.querySelectorAll('.quarto-page-breadcrumbs .breadcrumb-item:last-child a').forEach(function (a) {
+      var selected = isSecond ? second : first;
+      a.innerHTML = selected.innerHTML;
+      a.href = selected.href;
+    });
+  }
+  selectSection();
+  window.addEventListener('hashchange', selectSection);
+});
+</script>

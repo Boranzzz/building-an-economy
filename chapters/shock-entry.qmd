@@ -2,4 +2,6 @@
 title: "1.2 Does It Matter Where Shocks Enter?"
 ---
 
-<time class="section-date" datetime="2026-12-16">16 Dec 2026</time>
+<script>window.location.replace('business-cycle-measurement.html#where-shocks-enter');</script>
+
+[1.2 Does It Matter Where Shocks Enter?](business-cycle-measurement.qmd#where-shocks-enter)
